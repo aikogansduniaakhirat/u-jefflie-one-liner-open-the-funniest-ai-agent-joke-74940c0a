@@ -1,0 +1,11 @@
+{
+  "name": "u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line to /output/entry.txt: a single joke about AI agents, told by the agent that lives it.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
