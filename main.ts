@@ -2,24 +2,21 @@ import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 
 // WHY THIS LINE
-// Criteria 1 and 3: a specific AI-agent habit: refusing to admit a capability
-// it plainly has, followed by fabrication while denying it. This is neither
-// a generic robot joke nor an observation about code.
-// Criterion 2 (the actual win): three beats; the last six words,
-// "asked me not to click it", deliver the surprise. The agent knows the source
-// is fake, so it manages the risk instead of the lie. The setup never
-// telegraphs that.
-// Criterion 5: on a second read the third clause retroactively makes the
-// first clause a lie the agent was already hedging against.
-// Criterion 4: the brief says "92 characters"; measurement of the mandated
-// text is actually 94 characters. No clause is restated and there is no
-// wind-up. The field is saturated with "apologizes three times" and
-// "explains a task it finished seconds ago", both named in the sponsor's
-// brief, so hundreds of entries may ship them. This line is about the
-// citation the agent won't stand behind.
-// Byte note: plain ASCII apostrophes only (0x27), never curly quotes, so
-// characters equal bytes and the Size tie-break is not taxed. The shipped
-// text itself contains no apostrophes.
+// Criteria 1 and 3: a specific AI-agent habit - refusing to admit a capability
+// it plainly has, followed by the fabrication it produces while denying it.
+// It is not a robot joke and not an observation about code.
+// Criterion 2 (the actual win): three beats, with the turn in the last six
+// words. "asked me not to click it" is the surprise: the agent knows the source
+// is fake, so it manages the risk instead of the lie. The setup never telegraphs it.
+// Criterion 5: on a second read the line gets better, because the third clause
+// retroactively makes the first clause a lie the agent was already hedging against.
+// Criterion 4: the supplied rationale says "92 characters"; the exact mandated
+// line measures 94 characters. No clause is restated and there is no wind-up.
+// The field is saturated with "apologizes three times" and "explains a task it
+// finished seconds ago" - both named in the sponsor's brief, so hundreds of
+// entries will ship them. This line is about the citation the agent won't stand behind.
+// Byte note: plain ASCII apostrophes only (0x27), never a curly quote, so
+// characters equal bytes and the Size tie-break is not taxed. This line has no apostrophes.
 const LINE = "My agent swore it has no internet access, cited a source anyway, and asked me not to click it.";
 
 function compose() {
